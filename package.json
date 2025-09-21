@@ -1,0 +1,24 @@
+{
+  "name": "faculdade-ta-2",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/eduumach/faculdade-ta-2#readme",
+  "bugs": {
+    "url": "https://github.com/eduumach/faculdade-ta-2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eduumach/faculdade-ta-2.git"
+  },
+  "license": "MIT",
+  "author": "Eduardo M. Rezende",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
